@@ -1,4 +1,4 @@
-Below are charts showing the time taken to execute the different one-stage algorithms we have created on instances of varying sizes. Each one was created by generating sets of random numbers in length from 100 to 6500 in increments of 100. They have all followed their expected time complexities and have lines of best fit according to this. Note that the time taken was recorded in microseconds.
+Below are charts showing the time taken to execute the different one-stage algorithms we have created on instances of varying sizes. Each one was created by generating sets of random numbers in length from 100 to 6500 in increments of 100, the capacity for the bins in all of these instances was 100 and the numbers generated were all between 1 and 100. They have all followed their expected time complexities and have lines of best fit according to this. Note that the time taken was recorded in microseconds.
 ## FFD, BFD, WFD and MFFD
 All of these have a time complexity of O(n^2) and thus have a polynomial line of best fit of order 2.
 ![image](https://github.com/user-attachments/assets/6136a6d0-4d37-4ec7-b023-6b0e3ce023c7)
