@@ -9,5 +9,5 @@ All of these have a time complexity of O(n^2) and thus have a polynomial line of
 
 ## B2F and MF_2
 Both of these can be seen to roughly follow the shape of a polynomial line of best fit of order 3.
-![image](https://github.com/user-attachments/assets/4f9d207e-ae28-4cad-a820-66dd90a34967)
+![image](https://github.com/user-attachments/assets/e1fe70fc-c3c9-4d90-8420-5c1ae474af27)
 ![image](https://github.com/user-attachments/assets/43422ad3-fbee-4e68-ad8d-5d84d29d0f0b)
